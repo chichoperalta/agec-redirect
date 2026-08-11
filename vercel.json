@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/(:path*)",
+      "destination": "http://181.15.93.22:5266/:path*",
+      "permanent": false
+    }
+  ]
+}
